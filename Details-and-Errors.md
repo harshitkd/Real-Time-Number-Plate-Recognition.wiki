@@ -8,6 +8,7 @@
 * By default **OpenCV** works with the colour format [BGR] so one should use `cv2.COLOR_BGR2RGB`.
 * To save images with a unique name in the folder and in the .csv file, I used **UUID** that allows creating a unique **uniform identifier**.
 * Average Precision (AP) is obtained by finding the area under the precision-recall curve. The **mAP** for object detection is the average of the AP calculated for all the classes to determine the accuracy of a set of object detections from a model when compared to ground-truth object annotations of a dataset.
+* SSD MobileNet V2 FPNLite 320x320: speed - 22ms and COCO mAP - 22.2, got these information from [tensorflow zoo model](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf2_detection_zoo.md)
 
 ## Errors I faced.
 
